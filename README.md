@@ -52,6 +52,8 @@ gemini extensions install https://github.com/google/chrome-enterprise-premium-mc
 }
 ```
 
+For [Rovo CLI](https://community.atlassian.com/forums/discussion/3315222/introducing-rovo-cli-beta), run `rovo mcp` to edit `~/.rovo/mcp.json`. Add the `cep` entry above under `mcpServers` and set `"transport": "stdio"` inside `cep`.
+
 ### 2. Query the agent
 
 Restart your MCP client, then ask the agent to perform a check, for example:
